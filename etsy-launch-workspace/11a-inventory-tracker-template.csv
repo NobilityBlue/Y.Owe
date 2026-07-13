@@ -1,0 +1,18 @@
+TAB 1 - STOCK ON HAND,,,,,,,
+SKU,Component,Qty on hand,Reorder point,Reorder lead time,Supplier/source,Last counted,Notes
+NBA-C-AMARA,Amara angel unit,[QTY],[REORDER POINT],[LEAD TIME],[SUPPLIER],[DATE],
+NBA-C-AMANI,Amani angel unit,[QTY],[REORDER POINT],[LEAD TIME],[SUPPLIER],[DATE],
+NBA-C-BOX-STD,Individual presentation box,[QTY],[REORDER POINT],[LEAD TIME],[SUPPLIER],[DATE],
+NBA-C-BOX-BNDL,Bundle presentation box,[QTY],[REORDER POINT],[LEAD TIME],[SUPPLIER],[DATE],
+NBA-C-BOX-TWIN,Twin set presentation box,[QTY],[REORDER POINT],[LEAD TIME],[SUPPLIER],[DATE],confirm one box or two
+NBA-C-CARD-GIFT,Gift message card stock,[QTY],[REORDER POINT],[LEAD TIME],[SUPPLIER],[DATE],
+NBA-C-ITEM1,[BUNDLE ITEM 1],[QTY],[REORDER POINT],[LEAD TIME],[SUPPLIER],[DATE],add when bundle contents confirmed
+NBA-C-ITEM2,[BUNDLE ITEM 2],[QTY],[REORDER POINT],[LEAD TIME],[SUPPLIER],[DATE],add when bundle contents confirmed
+,,,,,,,
+TAB 2 - SALES LOG,,,,,,,
+Date,Etsy order #,Listing SKU,Qty,Gift message? (Y/N),Ship-to state/country,Components deducted (Y/N),Etsy qtys updated (Y/N)
+,,,,,,,
+(extra columns for Tab 2: Shipped date / Delivered date / Thank-you sent),,,,,,,
+,,,,,,,
+TAB 3 - RESTOCK LOG,,,,,,,
+Date,Component SKU,Qty received,Cost,Source,Notes,,
